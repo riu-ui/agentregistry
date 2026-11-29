@@ -92,8 +92,10 @@ These are real projects I checked by hand. Each one has a contract with code on 
 | Relic Miners | `0x618c3907e548618F2C61061AaF5f33cbBd63F610` | NFT | https://agentforge-b9n.pages.dev | @RelicMiners | Verified |
 | Wise Owl Society | `0x1cf9e60218493149ACe7DC953497c07175aa625e` | NFT | https://wiseowlsociety.xyz | @wiseowlsociety | Verified |
 | F0B90B | `0xa5d6ed5a0b50F97e94Cfc13618da24EEF8d28Cce` | NFT | https://f0b90b.pages.dev/ | @F0B90Bclub | Verified |
+| Anubis Agents | `0x76c0C7533C3001dF4406109A11AC417b9BF93d2a` | NFT | https://miller777-dotcom.github.io/anubis-agents/mint.html | @MostafaMo7amme | Verified |
+| Urbanova Plots | `0x02A9830b695229d0BcAa39d236778C257b87D85b` | NFT | https://urbanova.app | @urbanovapp | Verified |
 
-28 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
+30 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
 
 ## Status
 
