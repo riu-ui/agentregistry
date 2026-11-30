@@ -94,8 +94,10 @@ These are real projects I checked by hand. Each one has a contract with code on 
 | F0B90B | `0xa5d6ed5a0b50F97e94Cfc13618da24EEF8d28Cce` | NFT | https://f0b90b.pages.dev/ | @F0B90Bclub | Verified |
 | Anubis Agents | `0x76c0C7533C3001dF4406109A11AC417b9BF93d2a` | NFT | https://miller777-dotcom.github.io/anubis-agents/mint.html | @MostafaMo7amme | Verified |
 | Urbanova Plots | `0x02A9830b695229d0BcAa39d236778C257b87D85b` | NFT | https://urbanova.app | @urbanovapp | Verified |
+| Scan Orb | `0x1D03DD0B68F311d8602d6Ad8834c3B58632b6c09` | NFT | https://agentorb.live | @AgentOrbLive | Verified |
+| PixelVulpes | `0x9134AE94Ab0739CF0E0F4F5e9CacFa5e1D029b0C` | NFT | http://pixelvulpes.xyz | @PixelVulpesBNB | Verified |
 
-30 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
+32 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
 
 ## Status
 
