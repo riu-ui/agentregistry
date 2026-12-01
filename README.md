@@ -96,8 +96,9 @@ These are real projects I checked by hand. Each one has a contract with code on 
 | Urbanova Plots | `0x02A9830b695229d0BcAa39d236778C257b87D85b` | NFT | https://urbanova.app | @urbanovapp | Verified |
 | Scan Orb | `0x1D03DD0B68F311d8602d6Ad8834c3B58632b6c09` | NFT | https://agentorb.live | @AgentOrbLive | Verified |
 | PixelVulpes | `0x9134AE94Ab0739CF0E0F4F5e9CacFa5e1D029b0C` | NFT | http://pixelvulpes.xyz | @PixelVulpesBNB | Verified |
+| Balajis | `0xe2DA7343a8A845dAB1E40B1eCed2C42AA5547C09` | NFT | https://balajis.fun | @balajis | Verified |
 
-32 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
+33 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
 
 ## Status
 
