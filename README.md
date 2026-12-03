@@ -97,8 +97,9 @@ These are real projects I checked by hand. Each one has a contract with code on 
 | Scan Orb | `0x1D03DD0B68F311d8602d6Ad8834c3B58632b6c09` | NFT | https://agentorb.live | @AgentOrbLive | Verified |
 | PixelVulpes | `0x9134AE94Ab0739CF0E0F4F5e9CacFa5e1D029b0C` | NFT | http://pixelvulpes.xyz | @PixelVulpesBNB | Verified |
 | Balajis | `0xe2DA7343a8A845dAB1E40B1eCed2C42AA5547C09` | NFT | https://balajis.fun | @balajis | Verified |
+| Triforge Forge Keys | `0x9Ba4b1A4C0519B5dD8f773d7757fA2E3DbC666e0` | NFT | https://triforge.fun | @TriForgeAgent | Verified |
 
-33 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
+34 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
 
 ## Status
 
