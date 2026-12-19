@@ -99,8 +99,10 @@ These are real projects I checked by hand. Each one has a contract with code on 
 | Balajis | `0xe2DA7343a8A845dAB1E40B1eCed2C42AA5547C09` | NFT | https://balajis.fun | @balajis | Verified |
 | Triforge Forge Keys | `0x9Ba4b1A4C0519B5dD8f773d7757fA2E3DbC666e0` | NFT | https://triforge.fun | @TriForgeAgent | Verified |
 | MoonDelve Hero | `0x243c309210B941dA0c813452fC6c07cbf653220f` | NFT | https://restirestu.github.io/moondelve/ | @MoonviesNft | Verified |
+| Firebearer | `0x8b47354E7b76B1970a0D06365c8244a810d37493` | Token | https://firebearer.fun | @firebearerAI | Verified |
+| Ka Agents | `0xEa3eF06b3B6b1e8720CEa6C17647bba6743db160` | NFT | https://agentka.xyz | @kaAgents | Verified |
 
-35 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
+37 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
 
 ## Status
 
