@@ -101,8 +101,9 @@ These are real projects I checked by hand. Each one has a contract with code on 
 | MoonDelve Hero | `0x243c309210B941dA0c813452fC6c07cbf653220f` | NFT | https://restirestu.github.io/moondelve/ | @MoonviesNft | Verified |
 | Firebearer | `0x8b47354E7b76B1970a0D06365c8244a810d37493` | Token | https://firebearer.fun | @firebearerAI | Verified |
 | Ka Agents | `0xEa3eF06b3B6b1e8720CEa6C17647bba6743db160` | NFT | https://agentka.xyz | @kaAgents | Verified |
+| Dragon Wave 3 | `0x189904b4c88048a47b43bc085fb7d25dfbc4c25e` | NFT | https://dragonarenabsc.xyz/ | @AgentDragons09 | Verified |
 
-37 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
+38 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
 
 ## Status
 
