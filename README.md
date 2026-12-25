@@ -102,8 +102,11 @@ These are real projects I checked by hand. Each one has a contract with code on 
 | Firebearer | `0x8b47354E7b76B1970a0D06365c8244a810d37493` | Token | https://firebearer.fun | @firebearerAI | Verified |
 | Ka Agents | `0xEa3eF06b3B6b1e8720CEa6C17647bba6743db160` | NFT | https://agentka.xyz | @kaAgents | Verified |
 | Dragon Wave 3 | `0x189904b4c88048a47b43bc085fb7d25dfbc4c25e` | NFT | https://dragonarenabsc.xyz/ | @AgentDragons09 | Verified |
+| OG DONG | `0xb36B3A903650d4EDE46cafB4D34a7E6130E69515` | NFT | https://dongbnb.fun | @DongBnb | Verified |
+| OG BALAJIS | `0x97D50DEe3A6B2a35Efe515D778985673DCF63784` | NFT | https://balajis.fun | @balajis | Verified |
+| Coinage Pass | `0x22696158Fd0Cf82CB83784764f64841CE81C87F2` | NFT | https://coinagemedia.fun | @coinage_media | Verified |
 
-38 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
+41 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
 
 ## Status
 
