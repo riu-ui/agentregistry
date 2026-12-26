@@ -105,8 +105,9 @@ These are real projects I checked by hand. Each one has a contract with code on 
 | OG DONG | `0xb36B3A903650d4EDE46cafB4D34a7E6130E69515` | NFT | https://dongbnb.fun | @DongBnb | Verified |
 | OG BALAJIS | `0x97D50DEe3A6B2a35Efe515D778985673DCF63784` | NFT | https://balajis.fun | @balajis | Verified |
 | Coinage Pass | `0x22696158Fd0Cf82CB83784764f64841CE81C87F2` | NFT | https://coinagemedia.fun | @coinage_media | Verified |
+| Triforge Pass | `0xf77FB150cAffE44ad402E293A8d5635711049f69` | NFT | https://triforge.fun | @TriForgeAgent | Live |
 
-41 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
+42 projects now. The list keeps growing: new verified projects are added daily. Nothing enters the list without the contract, website, and X checks above.
 
 ## Status
 
